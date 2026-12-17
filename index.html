@@ -1,549 +1,597 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Iyappan Chandrasekar — Assistant / Associate Manager, Operations &amp; Process Excellence</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#14283F;
-    --ink-soft:#28405C;
-    --paper:#F6F3EC;
-    --paper-deep:#EEE9DC;
-    --gold:#B8863B;
-    --gold-soft:#D8B876;
-    --slate:#5B6B7A;
-    --charcoal:#262420;
-    --line:#D9D2C2;
-    --white:#FFFDF8;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--paper);
-    color:var(--charcoal);
-    font-family:'Inter',sans-serif;
-    font-size:16px;
-    line-height:1.6;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11px;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:var(--gold);
-    font-weight:500;
-  }
-  h1,h2,h3{
-    font-family:'Fraunces',serif;
-    font-weight:500;
-    color:var(--ink);
-    letter-spacing:-.01em;
-  }
-  a{color:inherit;}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iyappan Chandrasekar — Operations &amp; Delivery Management Leader | Online Resume</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display (Executive Serif), Plus Jakarta Sans (Clean Body Sans), JetBrains Mono (Metadata & Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  .slide{
-    position:relative;
-    max-width:980px;
-    margin:0 auto;
-    padding:64px 56px 48px;
-    border-left:1px solid var(--line);
-    border-right:1px solid var(--line);
-  }
-  .slide + .slide{border-top:1px solid var(--line);}
-  .slide-foot{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-top:40px;
-    padding-top:16px;
-    border-top:1px solid var(--line);
-    font-family:'IBM Plex Mono',monospace;
-    font-size:10.5px;
-    letter-spacing:.08em;
-    color:var(--slate);
-    text-transform:uppercase;
-  }
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F8F7F4',
+            surface: '#FFFFFF',
+            hairline: '#E3DFD7',
+            ink: '#131820',
+            muted: '#4A5568',
+            navy: '#1B365D',
+            'navy-light': '#EEF2F7',
+            gold: '#9A6B1F',
+            'gold-soft': '#FBF6EC',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
 
-  nav{
-    position:sticky; top:0; z-index:10;
-    background:rgba(246,243,236,.92);
-    backdrop-filter:blur(6px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-inner{
-    max-width:980px; margin:0 auto;
-    padding:16px 56px;
-    display:flex; justify-content:space-between; align-items:center;
-  }
-  .nav-name{font-family:'Fraunces',serif; font-size:15px; color:var(--ink); font-weight:600;}
-  .nav-links{display:flex; gap:28px; font-size:12.5px; letter-spacing:.04em;}
-  .nav-links a{text-decoration:none; color:var(--slate);}
-  .nav-links a:hover{color:var(--gold);}
+  <style>
+    body {
+      background-color: #F8F7F4;
+      color: #131820;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  .cover{
-    background:var(--ink);
-    color:var(--white);
-    border-color:var(--ink);
-  }
-  .cover .eyebrow{color:var(--gold-soft);}
-  .cover h1{
-    color:var(--white);
-    font-size:clamp(32px,4.6vw,46px);
-    line-height:1.1;
-    margin:18px 0 10px;
-    max-width:11em;
-  }
-  .cover p.role{
-    font-size:17px; color:#C9D3DD; max-width:38em; margin-bottom:28px;
-  }
-  .cover .meta{
-    display:flex; gap:28px; flex-wrap:wrap;
-    font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9FB0C2;
-  }
-  .cover .meta a{color:#C9D3DD; text-decoration:none;}
-  .cover .meta a:hover{color:var(--gold-soft);}
-  .cover .slide-foot{border-top-color:rgba(255,255,255,.16); color:#7E90A3;}
+    .resume-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E3DFD7;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(19, 24, 32, 0.03);
+    }
 
-  .stats{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:1px;
-    background:var(--line);
-    border:1px solid var(--line);
-  }
-  .stat{
-    background:var(--white);
-    padding:26px 20px;
-    text-align:center;
-  }
-  .stat .num{font-family:'Fraunces',serif; font-size:30px; color:var(--gold); font-weight:600;}
-  .stat .label{font-size:12px; color:var(--slate); margin-top:6px;}
-
-  .slide h2{font-size:26px; margin:14px 0 6px;}
-  .slide .lede{color:var(--slate); max-width:44em; font-size:15px; margin-bottom:30px;}
-
-  /* competency pills */
-  .pills{display:flex; flex-wrap:wrap; gap:10px;}
-  .pill{
-    font-family:'IBM Plex Mono',monospace; font-size:11.5px;
-    border:1px solid var(--line); padding:7px 12px; color:var(--ink-soft);
-    background:var(--white);
-  }
-
-  /* experience */
-  .job{
-    padding:28px 0;
-    border-top:1px solid var(--line);
-  }
-  .job:first-of-type{border-top:none;}
-  .job-head{
-    display:flex; justify-content:space-between; align-items:baseline;
-    flex-wrap:wrap; gap:6px 20px;
-    margin-bottom:2px;
-  }
-  .job-title{font-family:'Fraunces',serif; font-size:19px; color:var(--ink); font-weight:600;}
-  .job-dates{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--slate);}
-  .job-org{font-size:13.5px; color:var(--gold); font-weight:600; margin-bottom:2px;}
-  .job-loc{font-size:12.5px; color:var(--slate); font-style:italic; margin-bottom:12px;}
-  .job ul{list-style:none; margin-top:10px;}
-  .job li{
-    font-size:14px; color:var(--charcoal);
-    padding:5px 0 5px 18px; position:relative;
-  }
-  .job li::before{
-    content:"–"; position:absolute; left:0; color:var(--gold);
-  }
-  .gap-note{
-    font-size:13px; color:var(--slate); font-style:italic;
-    margin:14px 0 0; padding:12px 16px; background:var(--paper-deep); border:1px solid var(--line);
-  }
-  details.job-more{margin-top:8px;}
-  details.job-more summary{
-    cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:10.5px;
-    letter-spacing:.06em; text-transform:uppercase; color:var(--gold);
-    list-style:none;
-  }
-  details.job-more summary::-webkit-details-marker{display:none;}
-  details.job-more summary::before{content:"+ "; }
-  details.job-more[open] summary::before{content:"– "; }
-
-  /* skills grid */
-  .skill-grid{
-    display:grid; grid-template-columns:repeat(2,1fr); gap:0;
-    border-top:1px solid var(--line); border-left:1px solid var(--line);
-  }
-  .skill-group{
-    padding:22px 24px; border-right:1px solid var(--line); border-bottom:1px solid var(--line);
-  }
-  .skill-group .eyebrow{margin-bottom:10px; display:block;}
-  .skill-group ul{list-style:none;}
-  .skill-group li{
-    font-size:14px; padding:4px 0; color:var(--charcoal);
-    border-bottom:1px dotted var(--line);
-  }
-  .skill-group li:last-child{border-bottom:none;}
-
-  /* certs / education */
-  .cert-list{list-style:none; margin-top:6px;}
-  .cert-list li{
-    font-size:14.5px; padding:8px 0; border-bottom:1px dotted var(--line);
-  }
-  .cert-list li:last-child{border-bottom:none;}
-  .edu{font-size:14.5px; margin-top:6px;}
-
-  .contact{background:var(--ink); color:var(--white); border-color:var(--ink);}
-  .contact h2{color:var(--white);}
-  .contact .lede{color:#B9C4CF;}
-  .contact-row{
-    display:flex; gap:40px; flex-wrap:wrap; margin-top:24px;
-  }
-  .contact-item .eyebrow{color:var(--gold-soft); margin-bottom:6px; display:block;}
-  .contact-item a, .contact-item span{font-size:15px; color:var(--white); text-decoration:none;}
-  .contact-item a:hover{color:var(--gold-soft);}
-
-  @media (max-width:720px){
-    .slide{padding:44px 22px 32px;}
-    .nav-inner{padding:14px 22px;}
-    .stats{grid-template-columns:repeat(2,1fr);}
-    .skill-grid{grid-template-columns:1fr;}
-    .job-head{flex-direction:column; align-items:flex-start;}
-  }
-</style>
+    /* Clean print / Save as PDF styling */
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        color: #131820 !important;
+        font-size: 10.5pt;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .resume-card {
+        box-shadow: none !important;
+        border: 1px solid #D5D0C7 !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 12px !important;
+      }
+      .exp-role {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      a {
+        text-decoration: none !important;
+        color: inherit !important;
+      }
+    }
+  </style>
 </head>
-<body>
+<body class="bg-canvas text-ink selection:bg-navy selection:text-white">
 
-<nav>
-  <div class="nav-inner">
-    <div class="nav-name">Iyappan Chandrasekar</div>
-    <div class="nav-links">
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </div>
-</nav>
+  <!-- Sticky Top Utility Bar (Hidden on Print) -->
+  <header class="no-print sticky top-0 z-40 bg-canvas/95 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="w-2 h-2 rounded-full bg-navy shrink-0"></span>
+        <span class="font-mono text-xs uppercase tracking-wider text-muted truncate">
+          Online Executive Resume · Iyappan Chandrasekar
+        </span>
+      </div>
 
-<!-- COVER -->
-<section class="slide cover">
-  <span class="eyebrow">Online Resume</span>
-  <h1>Operations leadership that turns SLA data into measurable, automated performance.</h1>
-  <p class="role">Assistant Manager / Associate Manager with 20+ years across BPO/KPO/ITES operations — driving SLA/KPI governance, workforce &amp; capacity planning, and Lean Six Sigma-led process transformation for investment-banking and healthcare RCM clients, backed by hands-on Power Platform automation delivery.</p>
-  <div class="meta">
-    <span>CHENNAI, INDIA</span>
-    <a href="tel:+917871029933">+91 7871029933</a>
-    <a href="mailto:iyapsraji2023@gmail.com">iyapsraji2023@gmail.com</a>
-    <a href="https://linkedin.com/in/iyapsraji/" target="_blank" rel="noopener">LINKEDIN</a>
-    <a href="https://iyapsraji.github.io/portfolio-github-pages/" target="_blank" rel="noopener">PORTFOLIO</a>
-  </div>
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>PMP · Lean Six Sigma Green Belt</span>
-  </div>
-</section>
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="#experience" class="hidden sm:inline-block text-xs font-medium text-muted hover:text-navy px-2.5 py-1.5 rounded-md transition-colors">
+          Experience
+        </a>
+        <a href="#competencies" class="hidden sm:inline-block text-xs font-medium text-muted hover:text-navy px-2.5 py-1.5 rounded-md transition-colors">
+          Competencies
+        </a>
+        <a href="#education" class="hidden sm:inline-block text-xs font-medium text-muted hover:text-navy px-2.5 py-1.5 rounded-md transition-colors">
+          Credentials
+        </a>
+        <button
+          id="print-resume-btn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-navy text-white text-xs font-medium hover:bg-navy/90 transition-colors cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          <span>Print / Save as PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-<!-- STATS -->
-<section class="slide">
-  <span class="eyebrow">At a glance</span>
-  <h2>Track record</h2>
-  <p class="lede">Two decades split between frontline operations oversight, service delivery leadership, and the process-transformation work that turns SLA data into repeatable performance gains.</p>
-  <div class="stats">
-    <div class="stat"><div class="num">60%</div><div class="label">SLA compliance improvement</div></div>
-    <div class="stat"><div class="num">25%</div><div class="label">Operational efficiency gain</div></div>
-    <div class="stat"><div class="num">50+</div><div class="label">FTE team led</div></div>
-    <div class="stat"><div class="num">20+</div><div class="label">Years in operations</div></div>
-  </div>
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>02</span>
-  </div>
-</section>
+  <!-- Main Resume Sheet -->
+  <main class="print-container max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-6">
 
-<!-- SUMMARY + COMPETENCIES -->
-<section class="slide">
-  <span class="eyebrow">Profile</span>
-  <h2>Professional summary</h2>
-  <p class="lede" style="margin-bottom:26px;">Operations and process excellence professional with 20+ years across BPO/KPO/ITES environments, progressing from frontline operations oversight to service delivery and assistant-manager leadership. Proven record driving SLA/KPI performance, workforce and capacity planning, and Lean Six Sigma-led process transformation for global clients, including investment banking and healthcare RCM accounts. Combines operations governance (SOP design, quality/compliance audits, vendor and stakeholder management) with hands-on automation delivery (Power Platform, Power BI) to convert process gaps into measurable efficiency and service-level gains. PMP and Lean Six Sigma Green Belt certified.</p>
-  <span class="eyebrow" style="margin-bottom:12px; display:block;">Core competencies</span>
-  <div class="pills">
-    <span class="pill">SLA / KPI Management</span>
-    <span class="pill">Team Leadership (50+ FTE)</span>
-    <span class="pill">Workforce &amp; Capacity Planning</span>
-    <span class="pill">Lean Six Sigma (DMAIC, FMEA, SIPOC, VSM, Kaizen)</span>
-    <span class="pill">SOP Design &amp; Governance</span>
-    <span class="pill">Quality &amp; Compliance Audits (ISO)</span>
-    <span class="pill">Vendor &amp; Stakeholder Management</span>
-    <span class="pill">PMO Framework Development</span>
-    <span class="pill">Process Automation (RPA, Power Automate)</span>
-    <span class="pill">MIS &amp; Reporting</span>
-    <span class="pill">Hiring, Training &amp; Performance Management</span>
-    <span class="pill">Change Management</span>
-  </div>
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>03</span>
-  </div>
-</section>
+    <!-- HEADER & EXECUTIVE HERO CARD -->
+    <section class="resume-card p-6 sm:p-9 lg:p-10">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-7 md:gap-8 items-start">
 
-<!-- EXPERIENCE -->
-<section class="slide" id="experience">
-  <span class="eyebrow">Career history</span>
-  <h2>Professional experience</h2>
-  <p class="lede">Full role history from early-career call-center operations through assistant-manager service delivery leadership. Each entry expands to the complete responsibility set.</p>
+        <!-- Name, Title, Contact & Credentials -->
+        <div class="md:col-span-8 lg:col-span-9 space-y-4">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-gold font-medium">
+              Executive Curriculum Vitae
+            </p>
+            <h1 class="mt-1 font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight text-ink leading-tight">
+              IYAPPAN CHANDRASEKAR
+            </h1>
+            <p class="mt-2 font-mono text-xs sm:text-[13px] uppercase tracking-[0.07em] text-navy font-semibold leading-snug">
+              OPERATIONS &amp; DELIVERY MANAGEMENT LEADER &nbsp;|&nbsp; GLOBAL BAU GOVERNANCE, DATA OPERATIONS &amp; ENTERPRISE TRANSFORMATION
+            </p>
+          </div>
 
-  <div class="job">
-    <div class="job-head">
-      <span class="job-title">Assistant Manager</span>
-      <span class="job-dates">Dec 2024 – Jun 2025</span>
-    </div>
-    <div class="job-org">AGS Health India Pvt Ltd</div>
-    <div class="job-loc">Chennai, India</div>
-    <ul>
-      <li>Improved operational efficiency by 25% through process re-engineering and workflow optimization across service delivery teams.</li>
-      <li>Led quality and compliance audits, maintaining adherence to organizational audit standards and client governance requirements.</li>
-      <li>Directed team performance management, including capacity planning, performance reviews, and appraisals for direct reports.</li>
-    </ul>
-    <details class="job-more">
-      <summary>Show full responsibilities</summary>
-      <ul>
-        <li>Analyzed historical performance data to surface trends and deliver insights that improved SLA compliance, proactively validating client data ahead of deadlines to head off escalations.</li>
-        <li>Directed a team spanning Production, Quality, and Workflows — running daily stand-ups and dynamically reallocating resources to balance workloads across high-volume data queues.</li>
-        <li>Ensured strict SLA adherence, overseeing execution quality and end-to-end data operations, and standardized shift handovers to sustain continuous processing during peak volumes.</li>
-        <li>Drove workflow automation using Advanced Excel Macros, Power Apps, Power Automate, and Power Query to re-engineer core data validation processes and cut review turnaround time.</li>
-        <li>Led Root Cause Analysis and "Quality Walk" reviews to resolve complex client escalations, refresh SOPs, and eliminate repetitive manual work.</li>
-        <li>Served as the primary onshore point of contact for client service, production, and quality teams, running cross-functional meetings on new category requirements and project timelines.</li>
-        <li>Tracked floor performance through automated production dashboards covering accuracy, throughput, error rates, and on-time delivery, giving leadership real-time operational visibility.</li>
-        <li>Delivered weekly one-on-one feedback to team members and managed leave/permission scheduling to keep KPIs and workload distribution on track.</li>
-        <li>Planned capacity proactively from historical data to absorb last-minute absenteeism without disrupting delivery.</li>
-        <li>Built a centralized repository of client data and layouts for consistent team-wide reference, and stepped in as SME to directly support the team during high-volume periods.</li>
-      </ul>
-    </details>
-    <p class="gap-note">Family Priority Commitment (Jun 2025 – Jun 2026): Stepped away to address a resolved personal/family matter; immediately available to rejoin the workforce.</p>
-  </div>
+          <!-- Contact & Links Row -->
+          <div class="pt-3 border-t border-hairline flex flex-wrap items-center gap-x-3 gap-y-2 text-xs sm:text-sm text-muted">
+            <span class="inline-flex items-center gap-1.5 font-medium text-ink">
+              <svg class="w-3.5 h-3.5 text-navy shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              Chennai, India
+            </span>
+            <span class="text-hairline">|</span>
+            <a href="tel:+917871029933" class="hover:text-navy transition-colors font-medium text-ink">
+              +91 7871029933
+            </a>
+            <span class="text-hairline">|</span>
+            <a href="mailto:iyapsraji2023@gmail.com" class="hover:text-navy transition-colors font-medium text-ink">
+              iyapsraji2023@gmail.com
+            </a>
+            <span class="text-hairline">|</span>
+            <a href="https://linkedin.com/in/iyapsraji" target="_blank" rel="noopener noreferrer" class="text-navy hover:underline font-medium">
+              LinkedIn
+            </a>
+            <span class="text-hairline">|</span>
+            <a href="https://iyapsraji.github.io/portfolio-github-pages/" target="_blank" rel="noopener noreferrer" class="text-navy hover:underline font-medium">
+              Portfolio
+            </a>
+          </div>
 
-  <div class="job">
-    <div class="job-head">
-      <span class="job-title">Service Delivery Lead</span>
-      <span class="job-dates">Dec 2021 – Nov 2024</span>
-    </div>
-    <div class="job-org">Williams Lea India Pvt Ltd</div>
-    <div class="job-loc">Chennai, India</div>
-    <ul>
-      <li>Improved SLA compliance by 60% through redesigned escalation workflows and structured service governance for a global investment banking client.</li>
-      <li>Built and led a client-facing service desk, developing Power Automate workflows for case routing and SLA escalations, lifting SLA compliance to 98% and cutting response time by 65%.</li>
-      <li>Won the "Enterprise Automation Program" award (Q3 2022) for spearheading workflow automation using Advanced Excel Macros, Power Apps, Power Automate, and Power Query — re-engineering core data validation processes to cut review turnaround time by 60%, alongside measurable account performance and CSAT gains.</li>
-      <li>Directly managed team leaders across a 50+ FTE operation, holding hiring and termination authority and owning day-to-day performance management.</li>
-      <li>Maintained ISO compliance standards across the account and built a PMO-level methodology framework beyond team-level SOPs.</li>
-    </ul>
-    <details class="job-more">
-      <summary>Show full responsibilities</summary>
-      <ul>
-        <li>Analyzed historical performance data to surface trends and deliver insights that improved SLA compliance, proactively validating client data ahead of deadlines to head off escalations.</li>
-        <li>Directed a team spanning Production, Quality, and Workflows — running daily stand-ups and dynamically reallocating resources to balance workloads across high-volume data queues.</li>
-        <li>Led Root Cause Analysis and "Quality Walk" reviews to resolve complex client escalations, refresh SOPs, and eliminate repetitive manual work.</li>
-        <li>Served as the primary onshore point of contact for client service, production, and quality teams, running cross-functional meetings on new category requirements and project timelines.</li>
-        <li>Tracked floor performance through automated production dashboards covering accuracy, throughput, error rates, and on-time delivery, giving leadership real-time operational visibility.</li>
-        <li>Standardized shift handovers and monitored daily queues to sustain continuous global data processing and proactively mitigate SLA-breach risk during peak volumes.</li>
-        <li>Delivered weekly one-on-one feedback to team members and managed leave/permission scheduling to keep KPIs and workload distribution on track.</li>
-        <li>Planned capacity proactively from historical data to absorb last-minute absenteeism without disrupting delivery.</li>
-        <li>Built a centralized repository of client data and layouts for consistent team-wide reference, and stepped in as SME to directly support the team during high-volume periods.</li>
-      </ul>
-    </details>
-  </div>
+          <!-- Credentials Strip -->
+          <div class="pt-1 flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-md bg-navy-light border border-navy/15 font-mono text-[11px] font-medium text-navy">
+              PMP®
+            </span>
+            <span class="px-3 py-1 rounded-md bg-gold-soft border border-gold/25 font-mono text-[11px] font-medium text-gold">
+              Lean Six Sigma (IIM Rohtak)
+            </span>
+            <span class="px-3 py-1 rounded-md bg-canvas border border-hairline font-mono text-[11px] font-medium text-ink">
+              Microsoft Certified: Power BI Data Analyst &amp; Power Platform
+            </span>
+          </div>
+        </div>
 
-  <div class="job">
-    <div class="job-head">
-      <span class="job-title">Operations Executive — Call Center</span>
-      <span class="job-dates">Aug 2019 – Nov 2021</span>
-    </div>
-    <div class="job-org">Cosmic Global</div>
-    <div class="job-loc">India</div>
-    <ul>
-      <li>Owned call-center operations oversight — AHT, CSAT, QA/call-quality scoring, call volume, escalations, and SLA/service-level metrics (not agent-level call handling).</li>
-    </ul>
-    <details class="job-more">
-      <summary>Show full responsibilities</summary>
-      <ul>
-        <li>Analyzed historical performance data to surface trends and deliver insights that improved SLA compliance, proactively validating client data ahead of deadlines to head off escalations.</li>
-        <li>Directed a team spanning Production, Quality, and Workflows — running daily stand-ups and dynamically reallocating resources to balance workloads across high-volume data queues.</li>
-        <li>Ensured strict SLA adherence, overseeing execution quality and end-to-end data operations, and standardized shift handovers to sustain continuous processing during peak volumes.</li>
-        <li>Drove workflow automation using Advanced Excel Macros, Power Apps, Power Automate, and Power Query to re-engineer core data validation processes and cut review turnaround time.</li>
-        <li>Led Root Cause Analysis and "Quality Walk" reviews to resolve complex client escalations, refresh SOPs, and eliminate repetitive manual work.</li>
-        <li>Served as the primary onshore point of contact for client service, production, and quality teams, running cross-functional meetings on new category requirements and project timelines.</li>
-        <li>Tracked floor performance through automated production dashboards covering accuracy, throughput, error rates, and on-time delivery, giving leadership real-time operational visibility.</li>
-        <li>Delivered weekly one-on-one feedback to team members and managed leave/permission scheduling to keep KPIs and workload distribution on track.</li>
-        <li>Planned capacity proactively from historical data to absorb last-minute absenteeism without disrupting delivery.</li>
-        <li>Built a centralized repository of client data and layouts for consistent team-wide reference, and stepped in as SME to directly support the team during high-volume periods.</li>
-      </ul>
-    </details>
-  </div>
+        <!-- Profile Portrait Column (Suit + Hand-Folded Posture) -->
+        <div class="md:col-span-4 lg:col-span-3 flex flex-col items-center">
+          <div class="w-44 sm:w-48 md:w-full max-w-[210px] rounded-xl border border-hairline bg-gradient-to-b from-[#F5F3EE] to-[#EAE6DD] p-2">
+            <div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface border border-hairline/70">
+              <img
+                id="profile-img"
+                src="profile-headshot.png"
+                alt="Iyappan Chandrasekar — Executive portrait in suit with hand-folded posture"
+                class="w-full h-full object-cover object-top"
+                onerror="handlePortraitError()"
+              />
+              <!-- Styled Fallback if profile-headshot.png is not yet in folder -->
+              <div id="profile-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-3 text-center bg-gradient-to-b from-[#F9F8F5] to-[#ECE8DF]">
+                <svg class="w-12 h-12 text-navy/45 mb-1.5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                </svg>
+                <span class="font-mono text-[10px] uppercase tracking-wider text-navy font-semibold">
+                  profile-headshot.png
+                </span>
+                <span class="mt-1 text-[10px] text-muted leading-tight">
+                  Add file or preview locally below
+                </span>
+              </div>
+            </div>
 
-  <div class="job">
-    <div class="job-head">
-      <span class="job-title">Operations Supervisor — Call Center &amp; Vendor Management</span>
-      <span class="job-dates">Jan 2018 – Jan 2019</span>
-    </div>
-    <div class="job-org">Arcis E-Services</div>
-    <div class="job-loc">India</div>
-    <ul>
-      <li>Owned call-center operations oversight — AHT, CSAT, QA/call-quality scoring, call volume, escalations, and SLA/service-level metrics (not agent-level call handling).</li>
-      <li>Managed facilities and operations vendor contracts.</li>
-    </ul>
-    <details class="job-more">
-      <summary>Show full responsibilities</summary>
-      <ul>
-        <li>Supervised a customer experience (CX) team, coaching agents on call quality, empathy, and resolution effectiveness to lift CSAT scores.</li>
-        <li>Monitored and improved first-call resolution (FCR) through targeted quality audits and structured agent feedback loops.</li>
-        <li>Reduced repeat customer escalations by identifying root causes of recurring contacts and implementing corrective coaching and process fixes.</li>
-        <li>Reviewed customer feedback and complaint trends to refine call scripts, service standards, and agent training content.</li>
-        <li>Partnered with vendor management to align outsourced service delivery with customer experience benchmarks and SLA targets.</li>
-      </ul>
-    </details>
-  </div>
+            <!-- Offline / Local Image Preview Option (Hidden on Print) -->
+            <div class="no-print mt-2 text-center">
+              <label for="local-photo-input" class="inline-flex items-center justify-center w-full px-2 py-1 rounded border border-hairline bg-surface hover:border-navy text-[10px] font-mono text-muted hover:text-navy cursor-pointer transition-colors">
+                Preview Local Photo
+              </label>
+              <input id="local-photo-input" type="file" accept="image/*" class="sr-only" />
+            </div>
+          </div>
+        </div>
 
-  <div class="job">
-    <div class="job-head">
-      <span class="job-title">Sales &amp; Customer Support Executive</span>
-      <span class="job-dates">Jan 2017 – Jan 2018</span>
-    </div>
-    <div class="job-org">Adithya Machines</div>
-    <div class="job-loc">India</div>
-    <ul>
-      <li>Handled phone-based customer and sales operations.</li>
-    </ul>
-    <details class="job-more">
-      <summary>Show full responsibilities</summary>
-      <ul>
-        <li>Delivered phone-based customer support and sales service, resolving product inquiries and complaints to maintain high customer satisfaction.</li>
-        <li>Built rapport with customers through consultative, needs-based conversations, converting inbound inquiries into sales while upholding service quality standards.</li>
-        <li>Followed up proactively with customers post-sale to confirm satisfaction and resolve outstanding concerns, supporting repeat business.</li>
-        <li>Maintained accurate call and customer-interaction logs to support service continuity and quality tracking.</li>
-      </ul>
-    </details>
-  </div>
+      </div>
+    </section>
 
-  <div class="job">
-    <div class="job-head">
-      <span class="job-title">Creative Services Associate — Investment Banking Client Support</span>
-      <span class="job-dates">Mar 2005 – Jan 2017</span>
-    </div>
-    <div class="job-org">RR Donnelley Outsourcing</div>
-    <div class="job-loc">India</div>
-    <ul>
-      <li>Supported Creative Services delivery for investment banking clients, building the operational foundation of a 20+ year career across a 12-year tenure.</li>
-    </ul>
-  </div>
+    <!-- EXECUTIVE PROFILE SECTION -->
+    <section id="summary" class="resume-card p-6 sm:p-8">
+      <div class="flex items-center justify-between border-b border-hairline pb-3 mb-4">
+        <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink">
+          Executive Profile
+        </h2>
+        <span class="font-mono text-[10px] uppercase tracking-widest text-muted">20+ Years Experience</span>
+      </div>
 
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>04</span>
-  </div>
-</section>
+      <p class="text-sm sm:text-[15px] leading-relaxed text-muted">
+        Accomplished <strong class="text-ink font-semibold">Operations &amp; Delivery Management Leader</strong> with 20+ years of executive-level experience directing multi-regional global operations, full reporting lines, <strong class="text-ink font-semibold">Business-As-Usual (BAU) stability</strong>, and enterprise client commitments. Proven authority in orchestrating people, process, and technology to govern <strong class="text-ink font-semibold">Right-First-Time (FTR%) quality</strong>, <strong class="text-ink font-semibold">On-Time Delivery (OTD)</strong>, <strong class="text-ink font-semibold">SLA achievement</strong>, <strong class="text-ink font-semibold">revenue generation</strong>, and unit cost optimization.
+      </p>
 
-<!-- SKILLS -->
-<section class="slide" id="skills">
-  <span class="eyebrow">Toolkit</span>
-  <h2>Technical skills</h2>
-  <p class="lede">Operations governance paired with hands-on Power Platform delivery.</p>
-  <div class="skill-grid">
-    <div class="skill-group">
-      <span class="eyebrow">Microsoft Power Platform</span>
-      <ul>
-        <li>D365 CE plugins (C#/.NET)</li>
-        <li>PCF (PowerApps Component Framework)</li>
-        <li>Client-side JavaScript</li>
-        <li>Canvas Apps &amp; Model-driven Apps</li>
-        <li>Power Automate cloud flows</li>
-        <li>Power Automate Desktop / RPA (working exposure)</li>
-      </ul>
-    </div>
-    <div class="skill-group">
-      <span class="eyebrow">Power BI</span>
-      <ul>
-        <li>Report building</li>
-        <li>DAX</li>
-        <li>Power Query</li>
-        <li>SQL</li>
-        <li>Tenant-level administration (secondary exposure)</li>
-      </ul>
-    </div>
-    <div class="skill-group">
-      <span class="eyebrow">Other tools</span>
-      <ul>
-        <li>Windows PowerShell scripting</li>
-        <li>Azure Synapse / ADF / ADLS (basic familiarity)</li>
-        <li>MS Project / JIRA / SAP (working proficiency)</li>
-      </ul>
-    </div>
-    <div class="skill-group">
-      <span class="eyebrow">Analytics &amp; design</span>
-      <ul>
-        <li>Google Data Analytics coursework</li>
-        <li>IBM Data Analysis with Python coursework</li>
-        <li>Adobe Creative Suite (working proficiency)</li>
-      </ul>
-    </div>
-  </div>
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>05</span>
-  </div>
-</section>
+      <p class="mt-3.5 text-sm sm:text-[15px] leading-relaxed text-muted">
+        Recognized strategist in enterprise data governance, reference data operations, and converting complex operational metrics into automated Management Information System (MIS) scorecards and C-suite dashboards via Power BI, Power Query, Power Apps, Power Automate, and Advanced Excel. Brings hands-on practical experience across <strong class="text-ink font-semibold">Generative AI, Agentic AI, AI Agents, Microsoft Copilot, ChatGPT, Gemini, Claude, Machine Learning (ML), and Data Science concepts</strong>—applying AI to accelerate process improvement, revenue enablement, SLA fulfillment, and AI-assisted dashboard/report generation. Disciplined steward of cost governance who consistently prioritizes <strong class="text-ink font-semibold">free and no-cost automation tools</strong> for cost cutting, and whenever paid tool investment is required, analyzes and presents <strong class="text-ink font-semibold">Return on Investment (ROI)</strong> data to management to secure approval. Trusted partner to Transformation, Technology, and People/HR leadership in driving digital automation, Net Promoter Score (NPS) growth, succession pipelines, and a high-performance culture.
+      </p>
+    </section>
 
-<!-- CERTIFICATIONS + EDUCATION -->
-<section class="slide">
-  <span class="eyebrow">Credentials</span>
-  <h2>Certifications &amp; education</h2>
-  <ul class="cert-list">
-    <li>Project Management Professional (PMP)</li>
-    <li>Lean Six Sigma Green Belt — IIM Rohtak</li>
-    <li>Microsoft Power Platform</li>
-    <li>Microsoft Power BI</li>
-    <li>Google Data Analytics</li>
-    <li>IBM Data Analysis with Python</li>
-  </ul>
-  <p class="edu"><strong>B.Com</strong>, University of Madras</p>
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>06</span>
-  </div>
-</section>
+    <!-- CORE COMPETENCIES & TECHNICAL TOOLKIT -->
+    <section id="competencies" class="resume-card p-6 sm:p-8">
+      <div class="flex items-center justify-between border-b border-hairline pb-3 mb-5">
+        <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink">
+          Core Competencies &amp; Technical Toolkit
+        </h2>
+        <span class="font-mono text-[10px] uppercase tracking-widest text-muted">Capabilities Matrix</span>
+      </div>
 
-<!-- CONTACT -->
-<section class="slide contact" id="contact">
-  <span class="eyebrow">Get in touch</span>
-  <h2>Let's talk operations.</h2>
-  <p class="lede">Open to Assistant Manager / Associate Manager roles in operations, service delivery, and process excellence — including relocation to Hyderabad.</p>
-  <div class="contact-row">
-    <div class="contact-item">
-      <span class="eyebrow">Email</span>
-      <a href="mailto:iyapsraji2023@gmail.com">iyapsraji2023@gmail.com</a>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">Phone</span>
-      <span>+91 7871029933</span>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">Location</span>
-      <span>Chennai, India</span>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">LinkedIn</span>
-      <a href="https://linkedin.com/in/iyapsraji/" target="_blank" rel="noopener">linkedin.com/in/iyapsraji</a>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">Portfolio</span>
-      <a href="https://iyapsraji.github.io/portfolio-github-pages/" target="_blank" rel="noopener">iyapsraji.github.io/portfolio-github-pages</a>
-    </div>
-  </div>
-  <div class="slide-foot">
-    <span>Résumé — Iyappan Chandrasekar</span>
-    <span>07</span>
-  </div>
-</section>
+      <div class="divide-y divide-hairline border border-hairline rounded-lg overflow-hidden">
+        <!-- Row 1 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 bg-canvas/45">
+          <div class="md:col-span-4 px-4 py-3 font-semibold text-xs sm:text-sm text-navy bg-navy-light/55 border-b md:border-b-0 md:border-r border-hairline flex items-center">
+            Delivery &amp; BAU Governance
+          </div>
+          <div class="md:col-span-8 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed bg-surface">
+            BAU Stability, Incident Recovery, On-Time Delivery (OTD), Service Level Agreement (SLA) Adherence, Cycle Time &amp; Backlog Management, Capacity &amp; Resource Planning, Schedule Adherence, Business Continuity Planning (BCP).
+          </div>
+        </div>
 
+        <!-- Row 2 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 bg-canvas/45">
+          <div class="md:col-span-4 px-4 py-3 font-semibold text-xs sm:text-sm text-navy bg-navy-light/55 border-b md:border-b-0 md:border-r border-hairline flex items-center">
+            Quality &amp; Operational Excellence
+          </div>
+          <div class="md:col-span-8 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed bg-surface">
+            Right-First-Time (FTR%) Quality Management, Quality Error (QE%) Reduction, Control Plans &amp; Control Charts, Root-Cause Analysis (RCA), Preventive Actions, Standard Work, Continuous Improvement (Lean Six Sigma).
+          </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 bg-canvas/45">
+          <div class="md:col-span-4 px-4 py-3 font-semibold text-xs sm:text-sm text-navy bg-navy-light/55 border-b md:border-b-0 md:border-r border-hairline flex items-center">
+            Data, Reporting &amp; Analytics
+          </div>
+          <div class="md:col-span-8 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed bg-surface">
+            Data Operations &amp; Reference/Catalogue Data Governance, Management System Reports (MIS), Executive Dashboards, <strong class="font-semibold">AI-Assisted Dashboard &amp; Report Generation, Generative AI, ML &amp; Data Science Exposure</strong>, WBR/MBR/QBR Operating Rhythms, Throughput per FTE &amp; RPH Trend Analysis, Turnaround Time (TAT) Modeling.
+          </div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 bg-canvas/45">
+          <div class="md:col-span-4 px-4 py-3 font-semibold text-xs sm:text-sm text-navy bg-navy-light/55 border-b md:border-b-0 md:border-r border-hairline flex items-center">
+            People &amp; Stakeholder Leadership
+          </div>
+          <div class="md:col-span-8 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed bg-surface">
+            Multi-Tier Team Coaching &amp; Development, Succession Pipelines, Performance Management &amp; Constructive Feedback, Psychological Safety, Attrition &amp; Shrinkage Control, Cross-Functional Collaboration (Tech, Transformation, HR/DE&amp;I).
+          </div>
+        </div>
+
+        <!-- Row 5 -->
+        <div class="grid grid-cols-1 md:grid-cols-12 bg-canvas/45">
+          <div class="md:col-span-4 px-4 py-3 font-semibold text-xs sm:text-sm text-navy bg-navy-light/55 border-b md:border-b-0 md:border-r border-hairline flex items-center">
+            Program, Risk &amp; Automation
+          </div>
+          <div class="md:col-span-8 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed bg-surface">
+            Production Readiness &amp; Transition Management, Change Control, Risk &amp; Audit Compliance, Data Security, Power BI, Power Automate, Power Apps, Power Query, Advanced Excel (VBA/Macros, Complex Formulas, Pivot Tables), <strong class="font-semibold">AI Agents, Agentic AI, ChatGPT, Gemini, Claude, Microsoft Copilot, Free/No-Cost Automation Tools &amp; ROI Analysis</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+    <section id="experience" class="resume-card p-6 sm:p-8">
+      <div class="flex items-center justify-between border-b border-hairline pb-3 mb-6">
+        <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink">
+          Professional Experience
+        </h2>
+        <span class="font-mono text-[10px] uppercase tracking-widest text-muted">2005 – 2025</span>
+      </div>
+
+      <div class="space-y-7">
+
+        <!-- Role 1: AGS Health -->
+        <article class="exp-role border-l-2 border-navy pl-4 sm:pl-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink">
+                Assistant Manager - Operations, Workflow &amp; Reporting
+              </h3>
+              <p class="text-sm font-semibold text-navy">AGS Health India Pvt Ltd</p>
+            </div>
+            <span class="font-mono text-xs text-muted bg-canvas px-2.5 py-1 rounded border border-hairline w-fit">
+              December 2024 – June 2025
+            </span>
+          </div>
+
+          <ul class="mt-3 space-y-2 text-xs sm:text-sm text-muted leading-relaxed list-disc pl-4">
+            <li>
+              <strong class="text-ink font-semibold">Delivery &amp; BAU Governance:</strong> Owned day-to-day production across cross-functional reporting lines, ensuring BAU stability, rapid incident recovery, and consistent On-Time Delivery (OTD) against committed cycle times and SLAs.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Quality &amp; Cost Efficiency:</strong> Drove Right-First-Time (FTR%) outcomes and reduced Quality Error (QE%) rates via control plans, root-cause analysis (RCA), and standard work, improving overall operational efficiency and throughput per FTE by 25%.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Data Reporting, AI Dashboards &amp; Operating Rhythms:</strong> Engineered automated Power BI dashboards, Power Query data models, and AI-assisted reports using Generative AI (ChatGPT, Gemini, Claude, and Microsoft Copilot) to publish Weekly, Monthly, and Quarterly Business Review (WBR/MBR/QBR) scorecards, tracking backlog age, schedule adherence, and RPH trends.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Stakeholder Collaboration, AI Automation &amp; ROI Cost Control:</strong> Partnered with Technology and Transformation teams to build Power Automate, Power Apps, Copilot, and Agentic AI / AI Agent workflow trackers—applying AI for process improvement, SLA achievement, and revenue support while always prioritizing free and no-cost automation tools for cost cutting and presenting Return on Investment (ROI) data to management for approval when paid tool investments were required.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">People Leadership &amp; Performance Management:</strong> Coached analysts and team leads through structured 1-on-1 feedback, fostered psychological safety, and partnered with HR to strengthen employee engagement, DE&amp;I, and manager effectiveness.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Role 2: Williams Lea -->
+        <article class="exp-role border-l-2 border-navy/70 pl-4 sm:pl-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink">
+                Service Delivery Lead - Operations, Process Improvement &amp; Reporting
+              </h3>
+              <p class="text-sm font-semibold text-navy">Williams Lea India</p>
+            </div>
+            <span class="font-mono text-xs text-muted bg-canvas px-2.5 py-1 rounded border border-hairline w-fit">
+              December 2021 – November 2024
+            </span>
+          </div>
+
+          <ul class="mt-3 space-y-2 text-xs sm:text-sm text-muted leading-relaxed list-disc pl-4">
+            <li>
+              <strong class="text-ink font-semibold">End-to-End Operations &amp; BAU Stability:</strong> Directed large-scale 24/7 global production and data operations, managing cross-shift supervisors and operational analysts to maintain 100% uptime, healthy backlog age, and strict SLA adherence.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Executive MIS, Data Governance &amp; AI Analytics:</strong> Built automated Power BI dashboards, Power Query ETL pipelines, and Advanced Excel MIS reports incorporating Generative AI, ML, and Data Science concepts (leveraging ChatGPT, Gemini, Claude, and Copilot for reporting and insight generation) to govern reference data accuracy, cycle time vs. plan, utilization, and volume trends for senior leadership.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Transformation, AI Process Improvement &amp; ROI Governance:</strong> Spearheaded continuous improvement initiatives deploying Power Automate, Power Apps, AI Agents, and Copilot-enabled automation to accelerate turnaround times, boost client SLA compliance by 60%, and support organizational revenue generation—consistently prioritizing free/no-cost automation tools for cost cutting and presenting ROI analyses to management for paid tool approvals.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Client Readiness, Change &amp; Escalation Management:</strong> Led production readiness and seamless migrations for new client work without service disruption; chaired weekly client governance reviews and closed client escalations on time to elevate NPS.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Capacity Planning &amp; Risk Compliance:</strong> Owned capacity forecasting, workload balancing, 24/7 roster planning, and Business Continuity Planning (BCP), while enforcing strict adherence to data security, audit, and regulatory policies.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Succession &amp; Talent Development:</strong> Built succession pipelines for senior operational associates and supervisors, conducting rigorous KPI reviews and targeted coaching to sustain high performance and minimize attrition.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Role 3: Cosmic Global -->
+        <article class="exp-role border-l-2 border-hairline pl-4 sm:pl-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink">
+                Team Leader - Workflow, Reporting &amp; Analytics
+              </h3>
+              <p class="text-sm font-semibold text-navy">Cosmic Global Pvt. Ltd.</p>
+            </div>
+            <span class="font-mono text-xs text-muted bg-canvas px-2.5 py-1 rounded border border-hairline w-fit">
+              January 2019 – November 2021
+            </span>
+          </div>
+
+          <ul class="mt-3 space-y-2 text-xs sm:text-sm text-muted leading-relaxed list-disc pl-4">
+            <li>
+              <strong class="text-ink font-semibold">Multi-Shift Delivery &amp; Queue Governance:</strong> Supervised multi-shift production, real-time workflow dispatch, and delivery governance across structured data management and analytical reporting workflows.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Automated MIS &amp; KPI Dashboards:</strong> Authored weekly and monthly MIS reports using Power Query and Advanced Excel (Macros, Pivot Tables, Complex Formulas) to track throughput per FTE, RPH trends, utilization, and error variances.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Quality Control &amp; Capacity Balancing:</strong> Applied structured root-cause analysis (RCA) and preventive actions to eliminate pipeline bottlenecks, aligning shift rosters and cross-utilization with peak client demand.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">People Coaching &amp; Accountability:</strong> Conducted weekly KPI performance reviews, delivering constructive feedback and SOP coaching to drive First-Time-Right quality and team accountability.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Role 4: Arcis E-Services -->
+        <article class="exp-role border-l-2 border-hairline pl-4 sm:pl-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink">
+                Team Leader - Customer Operations &amp; Reporting
+              </h3>
+              <p class="text-sm font-semibold text-navy">Arcis E-Services Pvt. Ltd.</p>
+            </div>
+            <span class="font-mono text-xs text-muted bg-canvas px-2.5 py-1 rounded border border-hairline w-fit">
+              January 2018 – January 2019
+            </span>
+          </div>
+
+          <ul class="mt-3 space-y-2 text-xs sm:text-sm text-muted leading-relaxed list-disc pl-4">
+            <li>
+              <strong class="text-ink font-semibold">Operations &amp; SLA Management:</strong> Managed multi-channel operational workflows, real-time queue balancing, and schedule adherence across high-volume shifts to safeguard committed SLAs and turnaround targets.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Operational Reporting &amp; Roster Optimization:</strong> Monitored shrinkage, attrition, SLA adherence, and First Contact Resolution (FCR) via automated Excel status dashboards, executing tactical capacity and roster adjustments.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Performance Feedback &amp; Client Experience:</strong> Led weekly 1-on-1 coaching sessions grounded in quality audit logs, driving measurable improvements in First-Time-Right resolution and client satisfaction scores.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Role 5: Adithya Machines & Equipment -->
+        <article class="exp-role border-l-2 border-hairline pl-4 sm:pl-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink">
+                Team Leader - Operations &amp; Client Coordination
+              </h3>
+              <p class="text-sm font-semibold text-navy">Adithya Machines &amp; Equipment</p>
+            </div>
+            <span class="font-mono text-xs text-muted bg-canvas px-2.5 py-1 rounded border border-hairline w-fit">
+              January 2017 – January 2018
+            </span>
+          </div>
+
+          <ul class="mt-3 space-y-2 text-xs sm:text-sm text-muted leading-relaxed list-disc pl-4">
+            <li>
+              <strong class="text-ink font-semibold">Client &amp; Workflow Governance:</strong> Directed daily order fulfillment workflows, cross-functional vendor coordination, and CRM management reporting to ensure 100% contract and SLA compliance.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Process Standardization &amp; Risk Mitigation:</strong> Tracked delivery KPIs, standardized operational tracking templates, and proactively resolved client escalations through preventive workflow controls.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Role 6: RR Donnelley Outsourcing -->
+        <article class="exp-role border-l-2 border-hairline pl-4 sm:pl-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-ink">
+                Project Coordinator - Workflow &amp; Production Operations
+              </h3>
+              <p class="text-sm font-semibold text-navy">RR Donnelley Outsourcing</p>
+            </div>
+            <span class="font-mono text-xs text-muted bg-canvas px-2.5 py-1 rounded border border-hairline w-fit">
+              March 2005 – January 2017
+            </span>
+          </div>
+
+          <ul class="mt-3 space-y-2 text-xs sm:text-sm text-muted leading-relaxed list-disc pl-4">
+            <li>
+              <strong class="text-ink font-semibold">Workflow Scoping &amp; Resource Scheduling:</strong> Coordinated end-to-end intake queues, job scoping, cross-utilization, capacity planning, and multi-shift roster scheduling for global enterprise clients.
+            </li>
+            <li>
+              <strong class="text-ink font-semibold">Data Reporting &amp; Continuous Improvement:</strong> Built standardized Excel operational tracking reports to monitor cycle times, quality metrics, and on-time release rates, partnering with onshore managers to execute continuous improvement initiatives.
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION & PROFESSIONAL CERTIFICATIONS -->
+    <section id="education" class="resume-card p-6 sm:p-8">
+      <div class="flex items-center justify-between border-b border-hairline pb-3 mb-5">
+        <h2 class="font-serif text-xl sm:text-2xl font-semibold text-ink">
+          Education &amp; Professional Certifications
+        </h2>
+        <span class="font-mono text-[10px] uppercase tracking-widest text-muted">Academic &amp; Credentials</span>
+      </div>
+
+      <div class="divide-y divide-hairline border border-hairline rounded-lg overflow-hidden">
+        <div class="grid grid-cols-1 sm:grid-cols-12 bg-surface">
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm font-semibold text-ink bg-canvas/50 border-b sm:border-b-0 sm:border-r border-hairline">
+            Bachelor of Commerce (B.Com)
+          </div>
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm text-muted">
+            University of Madras
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 bg-surface">
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm font-semibold text-ink bg-canvas/50 border-b sm:border-b-0 sm:border-r border-hairline">
+            Project Management Professional (PMP®) Certification
+          </div>
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm text-muted">
+            Project Management Institute (PMI)
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 bg-surface">
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm font-semibold text-ink bg-canvas/50 border-b sm:border-b-0 sm:border-r border-hairline">
+            Lean Six Sigma Certification
+          </div>
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm text-muted">
+            Indian Institute of Management (IIM) Rohtak
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 bg-surface">
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm font-semibold text-ink bg-canvas/50 border-b sm:border-b-0 sm:border-r border-hairline">
+            Microsoft Certified
+          </div>
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm text-muted">
+            Power BI Data Analyst Associate &amp; Power Platform Fundamentals
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 bg-surface">
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm font-semibold text-ink bg-canvas/50 border-b sm:border-b-0 sm:border-r border-hairline">
+            Analytics &amp; Data Certifications
+          </div>
+          <div class="sm:col-span-6 px-4 py-3 text-xs sm:text-sm text-muted">
+            Google Data Analytics Professional Certificate &amp; IBM Data Analysis Using Python Certification
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Resume Page Scripts: Print Trigger, Portrait Fallback & Local Photo Preview -->
+  <script>
+    (function () {
+      const printBtn = document.getElementById('print-resume-btn');
+      const localPhotoInput = document.getElementById('local-photo-input');
+      const profileImg = document.getElementById('profile-img');
+      const profileFallback = document.getElementById('profile-fallback');
+
+      // Trigger print / save as PDF dialog
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      // Show styled fallback card if profile-headshot.png is missing
+      window.handlePortraitError = function () {
+        if (profileImg && profileFallback) {
+          profileImg.classList.add('hidden');
+          profileFallback.classList.remove('hidden');
+        }
+      };
+
+      // Allow previewing a local image file when viewing offline
+      if (localPhotoInput && profileImg && profileFallback) {
+        localPhotoInput.addEventListener('change', function (event) {
+          const file = event.target.files && event.target.files[0];
+          if (!file) return;
+
+          try {
+            const reader = new FileReader();
+            reader.onload = function (e) {
+              if (e.target && typeof e.target.result === 'string') {
+                profileImg.src = e.target.result;
+                profileImg.classList.remove('hidden');
+                profileFallback.classList.add('hidden');
+              }
+            };
+            reader.readAsDataURL(file);
+          } catch (err) {
+            handlePortraitError();
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
